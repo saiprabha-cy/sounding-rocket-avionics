@@ -1,0 +1,12 @@
+{
+  "cd_pressure": 0.1147532894112411,
+  "cd_pressure_forebody_side": 0.06222522819129085,
+  "cd_pressure_base": 0.05252806121995022,
+  "cd_friction": null,
+  "n_wall_points": 207,
+  "mach": 1.6,
+  "model": "euler",
+  "level": "fine",
+  "wall_s": 77.3,
+  "case": "/home/claude/rocket/04_cfd/su2_cases/euler_fine/M1.60"
+}

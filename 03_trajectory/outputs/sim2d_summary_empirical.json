@@ -1,0 +1,13 @@
+{
+  "apogee_m": 3001.485151871833,
+  "t_apogee_s": 23.60000000000089,
+  "max_mach": 0.999696241529154,
+  "max_q_Pa": 66825.22677656902,
+  "max_accel_g": 14.720188071864559,
+  "drift_m": 669.8693407556326,
+  "t_land_s": 190.78999999997146,
+  "land_speed_ms": 7.19354910810347,
+  "land_vertical_speed_ms": 6.538130372720948,
+  "cd_source": "empirical",
+  "mass_source": "FreeCAD mass properties"
+}

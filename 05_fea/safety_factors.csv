@@ -1,0 +1,4 @@
+case,material,nodes,tets,pressure_MPa,vonmises_max_MPa,displacement_max_mm,allowable_MPa,safety_factor,note
+A_fin_limit_load,G10_fiberglass,35900,17811,0.02377,27.978,1.22487,240.0,8.58,"q_max=66825 Pa, CLalpha=1.70/rad, alpha=8 deg, factor 1.5 -> dp=0.0238 MPa"
+B_thrust_bulkhead,Al6061_T6,24677,14706,0.73434,7.048,0.00808,276.0,39.16,"thrust 1682 N (x1.5) over r=27.0 mm footprint, rim fixed (conservative: stiffer than real)"
+C_verification_plate,Al6061_T6,24663,14696,1.00000,17.219,0.01527,276.0,16.03,"uniform 1 MPa, clamped rim"

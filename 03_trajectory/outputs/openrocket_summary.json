@@ -1,0 +1,20 @@
+{
+  "max_altitude_m": 2813.632247137337,
+  "max_velocity_ms": 327.1029111192065,
+  "max_mach": 0.967555619696394,
+  "max_acceleration_ms2": 125.19682405438678,
+  "time_to_apogee_s": 22.97862500000087,
+  "flight_time_s": 183.22729295579452,
+  "ground_hit_velocity_ms": 6.226056632505416,
+  "launch_rod_velocity_ms": 19.880879093306998,
+  "liftoff_mass_kg": 7.915054507257645,
+  "stability_first_valid_cal": 1.08564640447959,
+  "cp_first_valid_m": 1.280923107713102,
+  "cp_low_aoa_m": 1.3822062656396292,
+  "cg_at_low_aoa_m": 1.1604863118139033,
+  "stability_low_aoa_cal": 2.2171995382572596,
+  "t_low_aoa_s": 1.0542500000000008,
+  "cg_initial_m": 1.1782019966871926,
+  "max_dynamic_pressure_Pa": 62554.98068963124,
+  "drift_m": 119.6384102918583
+}

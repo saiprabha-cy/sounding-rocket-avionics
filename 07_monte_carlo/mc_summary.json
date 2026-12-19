@@ -1,0 +1,23 @@
+{
+  "n_runs": 200,
+  "success_rate": 1.0,
+  "success_ci95": [
+    0.9811539940816791,
+    1.0
+  ],
+  "apogee_mean_m": 2989.367042021812,
+  "apogee_std_m": 139.51969278566136,
+  "apogee_min_m": 2417.8652389153,
+  "apogee_max_m": 3319.214812821942,
+  "apogee_in_window_pct": 97.5,
+  "drift_abs_p95_m": 1195.8341510535763,
+  "landing_vspeed_max_ms": 6.745159022295901,
+  "drogue_airspeed_max_ms": 38.70000746494618,
+  "drogue_delay_mean_s": 0.4842000000000757,
+  "drogue_delay_max_s": 0.5700000000000891,
+  "kf_rms_mean_m": 1.998568548979317,
+  "max_mach_max": 1.1071187172454025,
+  "max_g_max": 16.06673100437092,
+  "n_faults_injected": 22,
+  "failed_runs": []
+}

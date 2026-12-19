@@ -1,0 +1,40 @@
+[
+  {
+    "case": "A_fin_limit_load",
+    "material": "G10_fiberglass",
+    "nodes": 35900,
+    "tets": 17811,
+    "pressure_MPa": 0.023774090919611548,
+    "vonmises_max_MPa": 27.978058497537067,
+    "displacement_max_mm": 1.2248701021583268,
+    "allowable_MPa": 240.0,
+    "safety_factor": 8.578150625467003,
+    "note": "q_max=66825 Pa, CLalpha=1.70/rad, alpha=8 deg, factor 1.5 -> dp=0.0238 MPa"
+  },
+  {
+    "case": "B_thrust_bulkhead",
+    "material": "Al6061_T6",
+    "nodes": 24677,
+    "tets": 14706,
+    "pressure_MPa": 0.7343395975087782,
+    "vonmises_max_MPa": 7.047960384390573,
+    "displacement_max_mm": 0.008077280136985655,
+    "allowable_MPa": 276.0,
+    "safety_factor": 39.160265516144115,
+    "note": "thrust 1682 N (x1.5) over r=27.0 mm footprint, rim fixed (conservative: stiffer than real)"
+  },
+  {
+    "case": "C_verification_plate",
+    "material": "Al6061_T6",
+    "nodes": 24663,
+    "tets": 14696,
+    "pressure_MPa": 1.0,
+    "vonmises_max_MPa": 17.218510670621313,
+    "displacement_max_mm": 0.015271300229110269,
+    "allowable_MPa": 276.0,
+    "safety_factor": 16.02926090877991,
+    "note": "uniform 1 MPa, clamped rim",
+    "analytic_w_mm": 0.015541305962264154,
+    "analytic_edge_stress_MPa": 17.28
+  }
+]

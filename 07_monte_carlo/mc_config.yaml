@@ -1,0 +1,16 @@
+# Monte-Carlo dispersion settings (1-sigma unless stated)
+n_runs: 200
+base_seed: 20261214
+thrust_scale_sigma: 0.03        # motor-to-motor total-impulse / thrust variation
+cd_scale_sigma: 0.07            # drag uncertainty (empirical + CFD fidelity)
+mass_scale_sigma: 0.02          # build-to-build mass variation
+wind_max_ms: 8.0                # uniform 0..max, random sign (head/tail wind in the launch plane)
+elevation_deg_mean: 87.0
+elevation_deg_sigma: 1.5
+# fault injection probabilities (per flight)
+p_baro_dropout: 0.05            # barometer freezes for 3-10 s somewhere in 4-20 s after power-up
+p_accel_failure: 0.02           # accelerometer freezes after launch (12-20 s after power-up)
+p_transonic_glitch: 0.20        # static-port pressure disturbance near Mach 1
+# acceptance criteria (documented in docs/requirements.md)
+require_success_rate: 0.95
+apogee_window_m: [2700, 3300]

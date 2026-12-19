@@ -1,0 +1,12 @@
+{
+  "cd_pressure": 0.0869706173841948,
+  "cd_pressure_forebody_side": 0.04756725688132907,
+  "cd_pressure_base": 0.03940336050286575,
+  "cd_friction": null,
+  "n_wall_points": 139,
+  "mach": 2.0,
+  "model": "euler",
+  "level": "medium",
+  "wall_s": 40.0,
+  "case": "/home/claude/rocket/04_cfd/su2_cases/euler_medium/M2.00"
+}

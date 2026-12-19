@@ -1,0 +1,12 @@
+part_a,part_b,overlap_mm3
+NoseCone,BodyTube,0.0000
+BodyTube,Bulkhead_BH1,0.0000
+BodyTube,Bulkhead_BH2,0.0000
+BodyTube,Bulkhead_BH3,0.0000
+MotorTube,Bulkhead_BH3,0.0000
+MotorTube,CenteringRing_CR1,0.0000
+MotorTube,CenteringRing_CR2,0.0000
+BodyTube,CenteringRing_CR1,0.0000
+BodyTube,CenteringRing_CR2,0.0000
+BodyTube,Fin_1,0.0000
+Fin_1,Fin_2,0.0000

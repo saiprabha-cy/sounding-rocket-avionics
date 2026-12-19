@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pyyaml>=6.0
+pytest>=7.0
+cea>=3.3            # official NASA CEA python package (propulsion). RocketCEA users: see docs
+rocketpy>=1.8
+gmsh>=4.11          # python API (on Linux may need: sudo apt install libglu1-mesa libxft2 libxcursor1 libxinerama1)
+meshio>=5.3
+# NOT installable with pip (install separately, see docs/STEP_BY_STEP_GUIDE.md):
+#   FreeCAD (includes CalculiX + Gmsh on Windows/macOS), SU2, ParaView, GMAT, OpenRocket, OpenVSP, XFLR5

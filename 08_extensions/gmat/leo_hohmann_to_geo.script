@@ -1,0 +1,72 @@
+%  GMAT script - LEO (400 km, 28.5 deg) propagation + two-burn Hohmann transfer to GEO.
+%  Companion to 08_extensions/orbital/orbit_analysis.py (same delta-v numbers: dv1 ~ 2.40 km/s, dv2 ~ 1.46 km/s).
+%  Written for GMAT R2022a/R2025a. NOT executed in the project's build sandbox (GMAT not installed) - if GMAT reports a
+%  syntax error, open GMAT > File > New Mission and rebuild with the 'Hohmann Transfer' sample (samples/Ex_HohmannTransfer.script)
+%  using the numbers in this file; see docs/STEP_BY_STEP_GMAT_OPENVSP_OPENROCKET.md.
+
+Create Spacecraft Sat;
+GMAT Sat.DateFormat = UTCGregorian;
+GMAT Sat.Epoch = '21 Dec 2026 00:00:00.000';
+GMAT Sat.CoordinateSystem = EarthMJ2000Eq;
+GMAT Sat.DisplayStateType = Keplerian;
+GMAT Sat.SMA = 6778.137;
+GMAT Sat.ECC = 0.0001;
+GMAT Sat.INC = 28.5;
+GMAT Sat.RAAN = 0;
+GMAT Sat.AOP = 0;
+GMAT Sat.TA = 0;
+GMAT Sat.DryMass = 150;
+GMAT Sat.Cd = 2.2;
+GMAT Sat.Cr = 1.8;
+GMAT Sat.DragArea = 1;
+GMAT Sat.SRPArea = 1;
+
+Create ForceModel Fm;
+GMAT Fm.CentralBody = Earth;
+GMAT Fm.PrimaryBodies = {Earth};
+GMAT Fm.GravityField.Earth.Degree = 8;
+GMAT Fm.GravityField.Earth.Order = 8;
+GMAT Fm.GravityField.Earth.PotentialFile = 'JGM2.cof';
+GMAT Fm.Drag = None;
+GMAT Fm.SRP = Off;
+
+Create Propagator Prop;
+GMAT Prop.FM = Fm;
+GMAT Prop.Type = RungeKutta89;
+GMAT Prop.InitialStepSize = 60;
+GMAT Prop.Accuracy = 9.999999999999999e-12;
+GMAT Prop.MinStep = 0.001;
+GMAT Prop.MaxStep = 2700;
+
+Create ImpulsiveBurn TOI;
+GMAT TOI.CoordinateSystem = Local;
+GMAT TOI.Origin = Earth;
+GMAT TOI.Axes = VNB;
+GMAT TOI.Element1 = 2.4;
+GMAT TOI.DecrementMass = false;
+
+Create ImpulsiveBurn GOI;
+GMAT GOI.CoordinateSystem = Local;
+GMAT GOI.Origin = Earth;
+GMAT GOI.Axes = VNB;
+GMAT GOI.Element1 = 1.46;
+GMAT GOI.DecrementMass = false;
+
+Create ReportFile Rpt;
+GMAT Rpt.Filename = 'leo_to_geo_states.txt';
+GMAT Rpt.Add = {Sat.ElapsedDays, Sat.Earth.SMA, Sat.Earth.ECC, Sat.Earth.Altitude};
+
+Create OrbitView View;
+GMAT View.Add = {Sat, Earth};
+GMAT View.CoordinateSystem = EarthMJ2000Eq;
+GMAT View.ViewPointReference = Earth;
+GMAT View.ViewPointVector = [ 0 0 60000 ];
+
+BeginMissionSequence;
+Propagate Prop(Sat) {Sat.ElapsedDays = 0.25};
+Report Rpt Sat.ElapsedDays Sat.Earth.SMA Sat.Earth.ECC Sat.Earth.Altitude;
+Maneuver TOI(Sat);
+Propagate Prop(Sat) {Sat.Apoapsis};
+Maneuver GOI(Sat);
+Propagate Prop(Sat) {Sat.ElapsedDays = 2.0};
+Report Rpt Sat.ElapsedDays Sat.Earth.SMA Sat.Earth.ECC Sat.Earth.Altitude;

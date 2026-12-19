@@ -1,0 +1,3 @@
+- Designed and simulated a 3 km sounding rocket end-to-end with open-source tools (NASA CEA, FreeCAD/CalculiX, SU2, RocketPy, OpenRocket); three independent solvers agree on liftoff mass (0 %), CG (<1 %) and stability (<10 %), apogee within 7 %.
+- Wrote closed-loop flight software in Python (Kalman filter, event state machine, CRC-16 telemetry): 1.3 m RMS altitude error; 200-flight Monte Carlo with injected sensor faults -> 100 % correct parachute deployment; found/fixed 3 fault-handling bugs via fault-injection tests (21 pytest cases).
+- Built a verification culture: auto-generated validation log (cross-checks vs hand calculations, RocketPy, OpenRocket, closed-form plate theory), documented assumptions and limitations.

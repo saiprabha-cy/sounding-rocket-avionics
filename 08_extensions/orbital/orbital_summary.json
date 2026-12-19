@@ -1,0 +1,18 @@
+{
+  "rocket_isp_s": 237.7,
+  "mass_ratio_this_rocket": 1.1861173950044095,
+  "ideal_dv_this_rocket_ms": 397.87433463275767,
+  "leo_400km_circular_velocity_ms": 7668.558175407055,
+  "earth_rotation_bonus_ms": 453.17951713161295,
+  "estimated_dv_required_to_LEO_ms": 8715.378658275444,
+  "single_stage_mass_ratio_needed_isp280": 23.9030153037456,
+  "propellant_fraction_needed": 0.9581642739506886,
+  "ratio_required_to_available": 21.904852612118933,
+  "hohmann_leo400_to_geo_dv1_ms": 2397.4702519984894,
+  "hohmann_dv2_ms": 1456.4868009939842,
+  "hohmann_total_ms": 3853.9570529924736,
+  "hohmann_transfer_time_h": 5.291245146747105,
+  "leo_period_min": 92.56040452087046,
+  "nodal_regression_sso_like_deg_day": 0.9814598510250909,
+  "nodal_regression_28p5deg_deg_day": -7.077446126907442
+}

@@ -1,0 +1,16 @@
+{
+  "cd_source": "empirical",
+  "apogee_agl_m": 3005.298287625225,
+  "apogee_time_s": 23.647205747127117,
+  "max_speed_ms": 338.36369803655936,
+  "max_mach": 1.0005221476950485,
+  "max_acceleration_g": 13.720362733289742,
+  "max_dynamic_pressure_Pa": 66872.72518816452,
+  "rail_exit_speed_ms": 19.8509799419359,
+  "static_margin_rail_exit_cal": 2.299372995312856,
+  "static_margin_initial_cal": 2.240475035108198,
+  "static_margin_burnout_cal": 3.280370346192803,
+  "impact_speed_ms": -6.530109643254087,
+  "lateral_distance_m": 419.49968333920356,
+  "total_impulse_Ns": 2894.791799999998
+}

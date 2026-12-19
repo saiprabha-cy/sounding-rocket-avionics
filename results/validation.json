@@ -1,0 +1,332 @@
+{
+  "02_CAD|Body tube mass: CAD vs analytic": {
+    "diff_pct": -2.3627001260730198e-14,
+    "item": "Body tube mass: CAD vs analytic",
+    "ref": 1.879583468716241,
+    "ref_label": "analytic",
+    "stage": "02_CAD",
+    "status": "PASS",
+    "test": 1.8795834687162405,
+    "test_label": "CAD",
+    "tol_pct": 1.0,
+    "unit": "kg"
+  },
+  "02_CAD|Fin mass (4x): CAD vs analytic": {
+    "diff_pct": 0.0,
+    "item": "Fin mass (4x): CAD vs analytic",
+    "ref": 0.18648,
+    "ref_label": "analytic",
+    "stage": "02_CAD",
+    "status": "PASS",
+    "test": 0.18648,
+    "test_label": "CAD",
+    "tol_pct": 1.0,
+    "unit": "kg"
+  },
+  "02_CAD|Structure mass: CAD vs analytic budget": {
+    "diff_pct": -0.2349253134781099,
+    "item": "Structure mass: CAD vs analytic budget",
+    "ref": 3.5315039169362237,
+    "ref_label": "analytic",
+    "stage": "02_CAD",
+    "status": "PASS",
+    "test": 3.5232075202888695,
+    "test_label": "CAD",
+    "tol_pct": 3.0,
+    "unit": "kg"
+  },
+  "03_OR|Apogee AGL: OpenRocket vs RocketPy": {
+    "diff_pct": -6.377604555165197,
+    "item": "Apogee AGL: OpenRocket vs RocketPy",
+    "ref": 3005.298287625225,
+    "ref_label": "RocketPy",
+    "stage": "03_OR",
+    "status": "FAIL",
+    "test": 2813.632247137337,
+    "test_label": "OpenRocket",
+    "tol_pct": 6.0,
+    "unit": "m"
+  },
+  "03_OR|Apogee gap OpenRocket vs RocketPy/sim2d": {
+    "item": "Apogee gap OpenRocket vs RocketPy/sim2d",
+    "note": "OpenRocket's drag (incl. transonic rise and AoA effects) is higher than the empirical Cd used by sim2d/RocketPy; treat the apogee as uncertain by about -6 %. MC cd_scale sigma = 7 % covers this.",
+    "stage": "03_OR",
+    "status": "INFO"
+  },
+  "03_OR|CG at liftoff: OpenRocket vs FreeCAD": {
+    "diff_pct": 0.13115847834111027,
+    "item": "CG at liftoff: OpenRocket vs FreeCAD",
+    "ref": 1.1766587090291618,
+    "ref_label": "FreeCAD",
+    "stage": "03_OR",
+    "status": "PASS",
+    "test": 1.1782019966871926,
+    "test_label": "OpenRocket",
+    "tol_pct": 3.0,
+    "unit": "m"
+  },
+  "03_OR|CP position (AoA<1 deg): OpenRocket vs Barrowman": {
+    "diff_pct": -1.4462241278584307,
+    "item": "CP position (AoA<1 deg): OpenRocket vs Barrowman",
+    "ref": 1.4024894058172162,
+    "ref_label": "Barrowman",
+    "stage": "03_OR",
+    "status": "PASS",
+    "test": 1.3822062656396292,
+    "test_label": "OpenRocket",
+    "tol_pct": 3.0,
+    "unit": "m"
+  },
+  "03_OR|Liftoff mass: OpenRocket vs FreeCAD": {
+    "diff_pct": -0.0019331524894572222,
+    "item": "Liftoff mass: OpenRocket vs FreeCAD",
+    "ref": 7.915207520288869,
+    "ref_label": "FreeCAD",
+    "stage": "03_OR",
+    "status": "PASS",
+    "test": 7.915054507257645,
+    "test_label": "OpenRocket",
+    "tol_pct": 2.0,
+    "unit": "kg"
+  },
+  "03_OR|Max Mach: OpenRocket vs RocketPy": {
+    "diff_pct": -3.294932358529105,
+    "item": "Max Mach: OpenRocket vs RocketPy",
+    "ref": 1.0005221476950485,
+    "ref_label": "RocketPy",
+    "stage": "03_OR",
+    "status": "PASS",
+    "test": 0.967555619696394,
+    "test_label": "OpenRocket",
+    "tol_pct": 6.0,
+    "unit": ""
+  },
+  "03_OR|Rail-exit speed: OpenRocket vs RocketPy": {
+    "diff_pct": 0.15061801210092562,
+    "item": "Rail-exit speed: OpenRocket vs RocketPy",
+    "ref": 19.8509799419359,
+    "ref_label": "RocketPy",
+    "stage": "03_OR",
+    "status": "PASS",
+    "test": 19.880879093306998,
+    "test_label": "OpenRocket",
+    "tol_pct": 3.0,
+    "unit": "m/s"
+  },
+  "03_OR|Static margin (AoA<1 deg): OpenRocket vs Barrowman": {
+    "diff_pct": -8.38135572651367,
+    "item": "Static margin (AoA<1 deg): OpenRocket vs Barrowman",
+    "ref": 2.420030940033129,
+    "ref_label": "Barrowman",
+    "stage": "03_OR",
+    "status": "PASS",
+    "test": 2.2171995382572596,
+    "test_label": "OpenRocket",
+    "tol_pct": 10.0,
+    "unit": "cal"
+  },
+  "03_TRAJ|Apogee AGL: 2-D sim vs RocketPy 6-DoF": {
+    "diff_pct": -0.1268804420876709,
+    "item": "Apogee AGL: 2-D sim vs RocketPy 6-DoF",
+    "ref": 3005.298287625225,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 3001.485151871833,
+    "test_label": "sim2d",
+    "tol_pct": 2.0,
+    "unit": "m"
+  },
+  "03_TRAJ|Max Mach: 2-D sim vs RocketPy": {
+    "diff_pct": -0.08254751459497302,
+    "item": "Max Mach: 2-D sim vs RocketPy",
+    "ref": 1.0005221476950485,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 0.999696241529154,
+    "test_label": "sim2d",
+    "tol_pct": 3.0,
+    "unit": ""
+  },
+  "03_TRAJ|Max dynamic pressure: 2-D sim vs RocketPy": {
+    "diff_pct": -0.07102807828131961,
+    "item": "Max dynamic pressure: 2-D sim vs RocketPy",
+    "ref": 66872.72518816452,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 66825.22677656902,
+    "test_label": "sim2d",
+    "tol_pct": 6.0,
+    "unit": "Pa"
+  },
+  "03_TRAJ|Stability requirement (>=1.5 cal at liftoff, <=4 at burnout)": {
+    "item": "Stability requirement (>=1.5 cal at liftoff, <=4 at burnout)",
+    "note": "liftoff 2.26 cal, burnout 3.28 cal",
+    "stage": "03_TRAJ",
+    "status": "PASS"
+  },
+  "03_TRAJ|Static margin (burnout): Barrowman vs RocketPy": {
+    "diff_pct": 0.07327262527220402,
+    "item": "Static margin (burnout): Barrowman vs RocketPy",
+    "ref": 3.280370346192803,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 3.2827739596641092,
+    "test_label": "Barrowman",
+    "tol_pct": 5.0,
+    "unit": "cal"
+  },
+  "03_TRAJ|Static margin (liftoff): Barrowman vs RocketPy": {
+    "diff_pct": 0.7958996415009885,
+    "item": "Static margin (liftoff): Barrowman vs RocketPy",
+    "ref": 2.240475035108198,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 2.2583069678805434,
+    "test_label": "Barrowman",
+    "tol_pct": 5.0,
+    "unit": "cal"
+  },
+  "03_TRAJ|Time to apogee: 2-D sim vs RocketPy": {
+    "diff_pct": -0.19962505350959905,
+    "item": "Time to apogee: 2-D sim vs RocketPy",
+    "ref": 23.647205747127117,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 23.60000000000089,
+    "test_label": "sim2d",
+    "tol_pct": 3.0,
+    "unit": "s"
+  },
+  "03_TRAJ|Touchdown speed: 2-D sim vs RocketPy": {
+    "diff_pct": 0.12282687282513044,
+    "item": "Touchdown speed: 2-D sim vs RocketPy",
+    "ref": 6.530109643254087,
+    "ref_label": "RocketPy",
+    "stage": "03_TRAJ",
+    "status": "PASS",
+    "test": 6.538130372720948,
+    "test_label": "sim2d",
+    "tol_pct": 15.0,
+    "unit": "m/s"
+  },
+  "04_CFD|Mesh study M=2: coarse mesh trend": {
+    "item": "Mesh study M=2: coarse mesh trend",
+    "note": "coarse 0.0203 -> medium 0.0476 -> fine 0.0580 (not fully converged; coarse is NOT usable)",
+    "stage": "04_CFD",
+    "status": "INFO"
+  },
+  "04_CFD|Mesh study M=2: medium vs fine nose wave CDp": {
+    "diff_pct": -18.0167898899255,
+    "item": "Mesh study M=2: medium vs fine nose wave CDp",
+    "ref": 0.05802072987562092,
+    "ref_label": "fine",
+    "stage": "04_CFD",
+    "status": "PASS",
+    "test": 0.04756725688132907,
+    "test_label": "medium",
+    "tol_pct": 25.0,
+    "unit": ""
+  },
+  "04_CFD|Nose wave drag M=2: SU2 Euler vs empirical": {
+    "diff_pct": 10.41148670556421,
+    "item": "Nose wave drag M=2: SU2 Euler vs empirical",
+    "ref": 0.05254954136279822,
+    "ref_label": "empirical",
+    "stage": "04_CFD",
+    "status": "PASS",
+    "test": 0.05802072987562092,
+    "test_label": "SU2",
+    "tol_pct": 30.0,
+    "unit": ""
+  },
+  "05_FEA|Clamped plate deflection: FEM vs closed form (thin plate + shear)": {
+    "diff_pct": -1.737342626221284,
+    "item": "Clamped plate deflection: FEM vs closed form (thin plate + shear)",
+    "ref": 0.015541305962264154,
+    "ref_label": "analytic",
+    "stage": "05_FEA",
+    "status": "PASS",
+    "test": 0.015271300229110269,
+    "test_label": "FEM",
+    "tol_pct": 5.0,
+    "unit": "mm"
+  },
+  "05_FEA|Clamped plate edge stress: FEM vs thin-plate theory": {
+    "diff_pct": -0.35584102649703575,
+    "item": "Clamped plate edge stress: FEM vs thin-plate theory",
+    "ref": 17.28,
+    "ref_label": "analytic",
+    "stage": "05_FEA",
+    "status": "PASS",
+    "test": 17.218510670621313,
+    "test_label": "FEM von Mises",
+    "tol_pct": 5.0,
+    "unit": "MPa"
+  },
+  "05_FEA|Fin flutter (Martin/NACA TN D-4197), min V_f/V along trajectory": {
+    "item": "Fin flutter (Martin/NACA TN D-4197), min V_f/V along trajectory",
+    "note": "min margin 1.7 at t=3.5 s, h=491 m, V=338 m/s (requirement >= 1.5)",
+    "stage": "05_FEA",
+    "status": "PASS"
+  },
+  "05_FEA|Safety factor A_fin_limit_load": {
+    "item": "Safety factor A_fin_limit_load",
+    "note": "sigma_vm 28.0 MPa vs allowable 240 MPa -> SF 8.6 (requirement >= 2)",
+    "stage": "05_FEA",
+    "status": "PASS"
+  },
+  "05_FEA|Safety factor B_thrust_bulkhead": {
+    "item": "Safety factor B_thrust_bulkhead",
+    "note": "sigma_vm 7.0 MPa vs allowable 276 MPa -> SF 39.2 (requirement >= 2)",
+    "stage": "05_FEA",
+    "status": "PASS"
+  },
+  "07_MC|Avionics success rate over 200 dispersed flights (incl. injected faults)": {
+    "item": "Avionics success rate over 200 dispersed flights (incl. injected faults)",
+    "note": "100.0 % (95 % CI 98.1-100.0 %), requirement >= 95 %",
+    "stage": "07_MC",
+    "status": "PASS"
+  },
+  "08_EXT|Fin CLalpha (fin alone): Barrowman vs VLM": {
+    "diff_pct": -3.7452626669409983,
+    "item": "Fin CLalpha (fin alone): Barrowman vs VLM",
+    "ref": 1.743189207438239,
+    "ref_label": "VLM",
+    "stage": "08_EXT",
+    "status": "PASS",
+    "test": 1.6779021928379099,
+    "test_label": "Barrowman",
+    "tol_pct": 10.0,
+    "unit": "/rad"
+  },
+  "08_EXT|Fin CLalpha (with reflection): VLM vs Helmbold": {
+    "diff_pct": 2.621808866443314,
+    "item": "Fin CLalpha (with reflection): VLM vs Helmbold",
+    "ref": 1.698653752738762,
+    "ref_label": "Helmbold",
+    "stage": "08_EXT",
+    "status": "PASS",
+    "test": 1.743189207438239,
+    "test_label": "VLM",
+    "tol_pct": 15.0,
+    "unit": "/rad"
+  },
+  "08_EXT|VLM rectangular wing AR=5 CLalpha vs Helmbold": {
+    "diff_pct": -3.29220102254754,
+    "item": "VLM rectangular wing AR=5 CLalpha vs Helmbold",
+    "ref": 4.253923555713787,
+    "ref_label": "Helmbold",
+    "stage": "08_EXT",
+    "status": "PASS",
+    "test": 4.113875840914187,
+    "test_label": "VLM",
+    "tol_pct": 5.0,
+    "unit": "/rad"
+  }
+}
