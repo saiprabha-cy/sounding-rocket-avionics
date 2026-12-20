@@ -36,13 +36,13 @@
     "unit": "kg"
   },
   "03_OR|Apogee AGL: OpenRocket vs RocketPy": {
-    "diff_pct": -6.377604555165197,
+    "diff_pct": -6.377669761259199,
     "item": "Apogee AGL: OpenRocket vs RocketPy",
     "ref": 3005.298287625225,
     "ref_label": "RocketPy",
     "stage": "03_OR",
     "status": "FAIL",
-    "test": 2813.632247137337,
+    "test": 2813.6302874997104,
     "test_label": "OpenRocket",
     "tol_pct": 6.0,
     "unit": "m"
@@ -66,13 +66,13 @@
     "unit": "m"
   },
   "03_OR|CP position (AoA<1 deg): OpenRocket vs Barrowman": {
-    "diff_pct": -1.4462241278584307,
+    "diff_pct": -1.44621314474087,
     "item": "CP position (AoA<1 deg): OpenRocket vs Barrowman",
     "ref": 1.4024894058172162,
     "ref_label": "Barrowman",
     "stage": "03_OR",
     "status": "PASS",
-    "test": 1.3822062656396292,
+    "test": 1.3822064196766894,
     "test_label": "OpenRocket",
     "tol_pct": 3.0,
     "unit": "m"
@@ -90,13 +90,13 @@
     "unit": "kg"
   },
   "03_OR|Max Mach: OpenRocket vs RocketPy": {
-    "diff_pct": -3.294932358529105,
+    "diff_pct": -3.2949281429082564,
     "item": "Max Mach: OpenRocket vs RocketPy",
     "ref": 1.0005221476950485,
     "ref_label": "RocketPy",
     "stage": "03_OR",
     "status": "PASS",
-    "test": 0.967555619696394,
+    "test": 0.9675556618746143,
     "test_label": "OpenRocket",
     "tol_pct": 6.0,
     "unit": ""
@@ -114,13 +114,13 @@
     "unit": "m/s"
   },
   "03_OR|Static margin (AoA<1 deg): OpenRocket vs Barrowman": {
-    "diff_pct": -8.38135572651367,
+    "diff_pct": -8.381292075649677,
     "item": "Static margin (AoA<1 deg): OpenRocket vs Barrowman",
     "ref": 2.420030940033129,
     "ref_label": "Barrowman",
     "stage": "03_OR",
     "status": "PASS",
-    "test": 2.2171995382572596,
+    "test": 2.2172010786278618,
     "test_label": "OpenRocket",
     "tol_pct": 10.0,
     "unit": "cal"

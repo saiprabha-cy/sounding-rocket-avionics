@@ -85,6 +85,13 @@ def run_fea(case, shape, mat_key, fixed_face, pressure_face, pressure_mpa, max_l
     vm = max(r.vonMises); disp = max(r.DisplacementLengths)
     inp = fea.inp_file_name
     shutil.copy(inp, os.path.join(OUT, "calculix_inp", case + ".inp"))
+    # dump nodal results (x,y,z in mm, von Mises in MPa, displacement magnitude in mm) for plotting with matplotlib (05_fea/make_fea_figures.py)
+    nodes = r.Mesh.FemMesh.Nodes
+    with open(os.path.join(OUT, "results", case + "_nodes.csv"), "w") as fh:
+        fh.write("x_mm,y_mm,z_mm,vonmises_MPa,disp_mm\n")
+        for i, nid in enumerate(r.NodeNumbers):
+            p_ = nodes[nid]
+            fh.write("%.4f,%.4f,%.4f,%.5f,%.6f\n" % (p_.x, p_.y, p_.z, r.vonMises[i], r.DisplacementLengths[i]))
     doc.saveAs(os.path.join(OUT, "freecad_fem", case + ".FCStd"))
     allow = MATS[mat_key]["allow"] / 1e6
     row = dict(case=case, material=mat_key, nodes=n_nodes, tets=n_elem, pressure_MPa=pressure_mpa, vonmises_max_MPa=vm,

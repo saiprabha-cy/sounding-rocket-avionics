@@ -1,0 +1,17 @@
+SR1 fin with mirror image (body = reflection plane)
+0.0                         | Mach
+0   0   0.0                 | iYsym  iZsym  Zsym
+0.016800  0.12000  0.1400   | Sref  Cref  Bref
+0.0  0.0  0.0               | Xref  Yref  Zref
+0.0                         | CDp
+#
+SURFACE
+Fin
+8  1.0  16  1.0             | Nchord Cspace Nspan Sspace
+YDUPLICATE
+0.0
+SECTION
+#Xle   Yle    Zle   Chord   Ainc
+0.0    0.0    0.0   0.1800   0.0
+SECTION
+0.0900  0.0700  0.0   0.0600   0.0

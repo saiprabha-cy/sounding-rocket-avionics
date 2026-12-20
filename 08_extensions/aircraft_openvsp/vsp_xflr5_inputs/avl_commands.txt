@@ -1,0 +1,8 @@
+avl fin.avl
+oper
+a a 5
+x
+st
+
+quit
+# CLa = CLtot/alpha(rad) -> compare with fin_expected_results.csv

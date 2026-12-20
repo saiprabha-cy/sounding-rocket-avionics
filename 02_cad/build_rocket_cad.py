@@ -293,8 +293,9 @@ def write_ascii_stl(shape, path, tol=0.3):
         fh.write("endsolid sr1\n")
 write_ascii_stl(asm, os.path.join(OUT, "stl", "SR1_Kestrel_assembly.stl"))
 write_ascii_stl(oml, os.path.join(OUT, "stl", "SR1_OML_body_only.stl"), 0.15)
-for n in ("NoseCone", "Fin_1", "Bulkhead_BH3"):
-    write_ascii_stl(parts[n][0].Shape, os.path.join(OUT, "stl", "%s.stl" % n))
+os.makedirs(os.path.join(OUT, "stl", "parts"), exist_ok=True)
+for n, (o, m) in parts.items():                      # one STL per part (also used by 02_cad/make_cad_renders.py)
+    write_ascii_stl(o.Shape, os.path.join(OUT, "stl", "parts", "%s.stl" % n), 0.4)
 
 doc.saveAs(os.path.join(OUT, "freecad", "SR1_Kestrel.FCStd"))
 

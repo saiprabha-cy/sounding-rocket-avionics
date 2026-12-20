@@ -81,6 +81,12 @@ The numbers computed by `08_extensions/aircraft_openvsp/fin_aero_check.py` (VLM:
 * **XFLR5:** Wing design: 2 sections per side (root y=0 chord 180 mm, offset 0; tip y=70 mm chord 60 mm, offset 90 mm), airfoil NACA 0003 (or a flat plate). Analysis: fixed-speed 30 m/s, alpha 0..8, *VLM2* method, no viscous. CL_alpha from the CL-alpha curve.
 * Agreement within about 10 % of 1.74 is expected (the body interference of the real fin adds about 40 % body-carry-over lift, not included here).
 
+## 7b. Real screenshots from your own machine
+* **ParaView (batch, no clicking):** `"C:\Program Files\ParaView 5.13\bin\pvbatch.exe" 04_cfd\paraview_render.py` -> `04_cfd/paraview/*.png`. In the GUI: File > Open `flow.vtu`, colour by Mach.
+* **FreeCAD GUI screenshots:** in FreeCAD's Python console: `os.environ["ROCKET_OUT"]=r"PROJ\02_cad"; exec(open(r"PROJ\02_cad\freecad_gui_screenshots.py").read())` (and the same with `05_fea\freecad_fem_gui_screenshots.py` and `ROCKET_OUT=...\05_fea` for the FEM stress views).
+* `python scripts/make_gallery.py` regenerates all pictures and `docs/GALLERY.md`.
+* **OpenVSP / XFLR5 / AVL:** all input files are in `08_extensions/aircraft_openvsp/vsp_xflr5_inputs/` (see its README). Take a screenshot of your result next to `fin_expected_polar_and_planform.png` and add it to the gallery.
+
 ## 8. Tests and troubleshooting
 * `pytest tests 06_avionics/tests -q` -> 21 tests.
 * `Exception while processing file` in FreeCAD headless means the script failed (FreeCAD still returns exit code 0). Run inside the GUI console to see the traceback, or use `freecadcmd` with the wrapper at the end of this file.

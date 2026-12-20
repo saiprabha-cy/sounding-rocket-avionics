@@ -1,0 +1,8 @@
+alpha_deg,CL_expected_VLM,note
+0,0.0000,"linear VLM, reference area S_full = 0.01680 m2, Mach 0 (incompressible)"
+2,0.0608,"linear VLM, reference area S_full = 0.01680 m2, Mach 0 (incompressible)"
+4,0.1217,"linear VLM, reference area S_full = 0.01680 m2, Mach 0 (incompressible)"
+6,0.1825,"linear VLM, reference area S_full = 0.01680 m2, Mach 0 (incompressible)"
+8,0.2434,"linear VLM, reference area S_full = 0.01680 m2, Mach 0 (incompressible)"
+10,0.3042,"linear VLM, reference area S_full = 0.01680 m2, Mach 0 (incompressible)"
+CL_alpha_per_rad,1.743,"Helmbold 1.699, Barrowman(fin alone) 1.678"

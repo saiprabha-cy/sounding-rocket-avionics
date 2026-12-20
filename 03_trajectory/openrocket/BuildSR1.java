@@ -13,13 +13,20 @@ import net.sf.openrocket.file.motor.GeneralMotorLoader;
 import net.sf.openrocket.file.GeneralRocketSaver;
 import net.sf.openrocket.simulation.*;
 import net.sf.openrocket.rocketcomponent.position.AxialMethod;
+import java.awt.Color;
+import java.awt.Graphics2D;
+import java.awt.image.BufferedImage;
+import javax.imageio.ImageIO;
+import java.lang.reflect.*;
+import net.sf.openrocket.gui.scalefigure.*;
+import net.sf.openrocket.gui.plot.*;
 
 public class BuildSR1 {
   static Properties p = new Properties();
   static double d(String k) { return Double.parseDouble(p.getProperty(k)); }
 
   public static void main(String[] a) throws Exception {
-    System.setProperty("java.awt.headless", "true");
+    if (System.getenv("DISPLAY") == null && System.getProperty("os.name").toLowerCase().contains("linux")) System.setProperty("java.awt.headless", "true");   // Windows/macOS/X11: normal AWT (needed for the design figure)
     p.load(new FileInputStream(a[0]));
     Application.setInjector(Guice.createInjector(new GuiModule(), new PluginModule()));
     OpenRocketDocument doc = OpenRocketDocumentFactory.createNewRocket();
@@ -117,6 +124,34 @@ public class BuildSR1 {
       for (int i = 0; i < t.size(); i += 2) w.println(t.get(i) + "," + z.get(i) + "," + v.get(i) + "," + m.get(i) + "," + cd.get(i) + "," + sl.get(i) + "," + Math.toDegrees(br.get(FlightDataType.TYPE_AOA).get(i)) + "," + cl.get(i) + "," + br.get(FlightDataType.TYPE_CG_LOCATION).get(i));
     }
     new GeneralRocketSaver().save(new File(a[1]), doc);
+    if (a.length > 3) renderImages(rocket, sim, a[3]);
     System.out.println("saved " + a[1]);
+  }
+
+  // OpenRocket's OWN renderers (same code as the GUI): design figure and simulation plots, drawn headless to PNG
+  static void renderImages(Rocket rocket, Simulation sim, String dir) {
+    new File(dir).mkdirs();
+    try {
+      RocketFigure fig = new RocketFigure(rocket);
+      fig.setType(RocketPanel.VIEW_TYPE.SideView);
+      int w = 1800, h = 420; fig.setSize(w, h); fig.setBackground(Color.WHITE);
+      BufferedImage img = new BufferedImage(w, h, BufferedImage.TYPE_INT_RGB);
+      Graphics2D g = img.createGraphics(); g.setColor(Color.WHITE); g.fillRect(0, 0, w, h);
+      fig.doLayout(); fig.paint(g); g.dispose(); ImageIO.write(img, "png", new File(dir + "/openrocket_design_side.png"));
+      System.out.println("IMAGE openrocket_design_side.png");
+    } catch (Throwable t) { System.out.println("IMAGE_FAIL design " + t); t.printStackTrace(System.out); }
+    try {
+      Constructor<SimulationPlot> c = SimulationPlot.class.getDeclaredConstructor(Simulation.class, PlotConfiguration.class, boolean.class);
+      c.setAccessible(true);
+      String[] names = {"vertical", "stability", "total"};
+      for (int i = 0; i < Math.min(3, PlotConfiguration.DEFAULT_CONFIGURATIONS.length); i++) {
+        PlotConfiguration cfg = PlotConfiguration.DEFAULT_CONFIGURATIONS[i];
+        SimulationPlot sp = c.newInstance(sim, cfg, true);
+        Method m = SimulationPlot.class.getDeclaredMethod("getJFreeChart"); m.setAccessible(true);
+        org.jfree.chart.JFreeChart chart = (org.jfree.chart.JFreeChart) m.invoke(sp);
+        org.jfree.chart.ChartUtilities.saveChartAsPNG(new File(dir + "/openrocket_plot_" + names[i] + ".png"), chart, 1400, 700);
+        System.out.println("IMAGE openrocket_plot_" + names[i] + ".png  (" + cfg.getName() + ")");
+      }
+    } catch (Throwable t) { System.out.println("IMAGE_FAIL plot " + t); t.printStackTrace(System.out); }
   }
 }

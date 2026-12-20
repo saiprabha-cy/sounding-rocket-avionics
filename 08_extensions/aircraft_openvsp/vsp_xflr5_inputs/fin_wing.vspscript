@@ -1,0 +1,27 @@
+// SR-1 fin + mirror image -> OpenVSP wing.  File > Run Script.  (written from the OpenVSP scripting docs; if a parameter name
+// is rejected in your version, set that value in the GUI: Wing > Planform/XSec tab. The numbers are in fin_geometry.csv.)
+void main()
+{
+    string w = AddGeom( "WING", "" );
+    SetGeomName( w, "SR1_fin" );
+    SetParmVal( w, "Sym_Planar_Flag", "Sym", SYM_XZ );
+    SetParmVal( w, "Span", "XSec_1", 0.0700 );            // semi-span (fin height)
+    SetParmVal( w, "Root_Chord", "XSec_1", 0.1800 );
+    SetParmVal( w, "Tip_Chord", "XSec_1", 0.0600 );
+    SetParmVal( w, "Sweep", "XSec_1", 52.125 );   // leading-edge sweep angle
+    SetParmVal( w, "Sweep_Location", "XSec_1", 0.0 );
+    SetParmVal( w, "Tess_W", "Shape", 33 );
+    Update();
+    WriteVSPFile( GetVSPFileName(), SET_ALL );
+    // VSPAERO vortex lattice sweep (Mach 0.3, alpha 0..8):
+    SetAnalysisInputDefaults( "VSPAEROSweep" );
+    SetDoubleAnalysisInput( "VSPAEROSweep", "MachStart", {0.3} );
+    SetIntAnalysisInput( "VSPAEROSweep", "MachNpts", {1} );
+    SetDoubleAnalysisInput( "VSPAEROSweep", "AlphaStart", {0.0} );
+    SetDoubleAnalysisInput( "VSPAEROSweep", "AlphaEnd", {8.0} );
+    SetIntAnalysisInput( "VSPAEROSweep", "AlphaNpts", {5} );
+    SetDoubleAnalysisInput( "VSPAEROSweep", "Sref", {0.016800} );
+    SetDoubleAnalysisInput( "VSPAEROSweep", "bref", {0.1400} );
+    SetDoubleAnalysisInput( "VSPAEROSweep", "cref", {0.12000} );
+    string res = ExecAnalysis( "VSPAEROSweep" );
+}

@@ -26,9 +26,10 @@ def main():
     if not jar or not java:
         print("[SKIP] OpenRocket stage: need 'java' and OPENROCKET_JAR (see docstring). Manual alternative: OPENROCKET_BUILD_SHEET.md"); return 2
     make_properties.main()
+    xvfb = [shutil.which('xvfb-run'), '-a'] if (sys.platform.startswith('linux') and not os.environ.get('DISPLAY') and shutil.which('xvfb-run')) else []   # virtual display for OpenRocket's figure renderer
     out_dir = HERE / "_tmp"; out_dir.mkdir(exist_ok=True)
     ork = HERE / "SR1_Kestrel.ork"
-    r = subprocess.run([java, "-Djava.awt.headless=true", "-cp", jar, str(HERE / "BuildSR1.java"), str(HERE / "sr1.properties"), str(ork), str(out_dir)],
+    r = subprocess.run(xvfb + [java, "-cp", jar, str(HERE / "BuildSR1.java"), str(HERE / "sr1.properties"), str(ork), str(out_dir), str(HERE / "images")],
                        capture_output=True, text=True)
     res = {}
     for line in r.stdout.splitlines():

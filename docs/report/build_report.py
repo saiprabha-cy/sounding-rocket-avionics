@@ -94,23 +94,31 @@ The grain length was found by bisection so that the flight simulation reaches th
 
 <h2>3. CAD and mass properties (FreeCAD)</h2>
 <p>Parametric build script (Part workbench) produces {len(R.get('cad',{}))} summary values; structure {g('cad','structure_mass_kg'):.2f} kg, dry {g('cad','dry_mass_kg'):.2f} kg, liftoff {g('cad','loaded_mass_kg'):.2f} kg, CG {g('cad','cg_loaded_m'):.3f} m from the nose (liftoff). CAD mass agrees with the independent analytic budget (see validation).</p>
+{sec_fig('02_cad/screenshots/freecad_xray.png','REAL FreeCAD screenshot: transparent shell showing bulkheads BH1-BH3, centering rings and motor mount tube', '70%')}
+{sec_fig('02_cad/screenshots/freecad_tail_closeup.png','REAL FreeCAD screenshot: fins, centering rings, motor tube', '55%')}
 
 <h2>4. Trajectory and stability</h2>
 <p>Three independent flight simulators agree on the key numbers: a fast 2-D point-mass model, RocketPy 6-DoF, and the OpenRocket engine run headlessly (the generated <code>SR1_Kestrel.ork</code> also opens in the OpenRocket GUI).
 Barrowman stability is reproduced by hand to better than 1 % against RocketPy.</p>
 {sec_fig('03_trajectory/outputs/compare_trajectories.png','Altitude: RocketPy vs fast 2-D simulation', '70%')}
+{sec_fig('03_trajectory/openrocket/images/openrocket_plot_vertical.png','REAL OpenRocket 23.09 plot (its own plotting code): altitude, velocity, acceleration, events', '85%')}
 <div class="warn"><b>Open discrepancy.</b> OpenRocket predicts {orr.get('max_altitude_m', float('nan')):.0f} m, {abs(100*(orr.get('max_altitude_m', 0)-rp['apogee_agl_m'])/rp['apogee_agl_m']):.1f} % lower than RocketPy / the fast sim, which both use my empirical Cd model (so they share its error). After correcting two flaws that the OpenRocket comparison exposed
 (an unjustified base-drag reduction and missing fin-edge drag), the empirical Cd is within about 10 % of OpenRocket's over M = 0.07-0.76, but OpenRocket has a larger transonic rise. Treat the predicted apogee as uncertain by roughly -6 %; the Monte-Carlo drag dispersion (sigma 7 %) covers this, and a real build would size impulse with margin.</div>
 
 <h2>5. CFD (Gmsh + SU2)</h2>
 <p>Axisymmetric Euler solutions of the body (no fins) at M = 1.1, 1.3, 1.6, 2.0 on a {R.get('cfd',{}).get('mesh','fine')} mesh give the <b>nose wave drag</b> (C<sub>D,wave</sub> = {g('cfd','nose_wave_cd_M2'):.3f} at M = 2, within 30 % of the empirical estimate). A mesh study (coarse 0.020, medium 0.048, fine 0.058) shows the result is still converging - the fine mesh is within about 18 % of the medium one, so treat it as +/- 15 %.
 Euler flow cannot give skin friction or base drag (and the side/base split of inviscid pressure drag is not physical for a flat-base body, the d'Alembert paradox), so those terms stay empirical. The nominal flight peaks at M = {rp['max_mach']:.2f}, so the CFD-informed supersonic drag barely changes the nominal apogee.</p>
-{sec_fig('04_cfd/flowfield_M2.0.png','SU2 axisymmetric Euler, M = 2.0: oblique nose shock and base expansion', '85%')}
+{sec_fig('04_cfd/paraview/paraview_mach_M2.0.png','REAL ParaView render of the SU2 solution: Mach number at M = 2.0 (nose shock, base expansion, wake)', '95%')}
+{sec_fig('04_cfd/paraview/paraview_cp_M2.0.png','REAL ParaView render: pressure coefficient at M = 2.0', '95%')}
+{sec_fig('04_cfd/paraview/paraview_mesh_nose.png','REAL ParaView render: unstructured mesh at the nose (fine level)', '70%')}
 {sec_fig('04_cfd/cd_vs_mach.png','Body drag coefficient vs Mach: SU2-calibrated vs fully empirical', '60%')}
 
 <h2>6. Structures (FreeCAD FEM + CalculiX)</h2>
 <p>Linear static, 2nd-order tetrahedra. Fin at limit aerodynamic load x 1.5: safety factor {sfa:.1f}. Thrust bulkhead (rim clamped, motor thrust x 1.5): safety factor {sfb:.1f}. A verification case (clamped disc under uniform pressure) agrees with closed-form plate theory including shear deformation to {abs(V['05_FEA|Clamped plate deflection: FEM vs closed form (thin plate + shear)']['diff_pct']):.1f} % in deflection.
 Fin flutter (NACA TN D-4197) has a minimum margin of {g('fea','fin_flutter_min_margin'):.2f} - this, not strength, is the limiting fin check. A vortex-lattice calculation showed that my first fin load used the wrong aspect ratio (it ignored the body as reflection plane); the load was corrected (+90 %) and the FEA re-run.</p>
+
+{sec_fig('05_fea/screenshots/freecad_fem_A_vm.png','REAL FreeCAD FEM workbench: von Mises stress on the fin (Pa), CalculiX result', '65%')}
+{sec_fig('05_fea/screenshots/freecad_fem_B_vm.png','REAL FreeCAD FEM workbench: von Mises stress on the thrust bulkhead (Pa)', '55%')}
 
 <h2>7. Avionics and flight software</h2>
 <p>Components: two-axis accelerometer + gyro + barometer models (bias, noise, clipping, dropouts); pitch estimator (pad-calibrated gyro integration); 3-state Kalman filter (height, velocity, accelerometer bias) with innovation gating;
@@ -128,6 +136,7 @@ Note: success statistics describe the <i>simulated</i> avionics against the <i>s
 <p>Orbital: this rocket delivers about {R['orbital_extension']['ideal_dv_this_rocket_ms']:.0f} m/s of ideal delta-v; reaching a 400 km orbit needs about {R['orbital_extension']['estimated_dv_required_to_LEO_ms']:.0f} m/s ({R['orbital_extension']['ratio_required_to_available']:.0f}x more, single-stage mass ratio about {R['orbital_extension']['single_stage_mass_ratio_needed_isp280']:.0f}) - hence "sounding rocket". A GMAT script for the LEO-to-GEO Hohmann transfer is included (not executed in the build environment).
 Fin aerodynamics: a compact vortex-lattice code (stand-in for OpenVSP/XFLR5) gives fin C<sub>L,alpha</sub> = {R['fin_aero']['CLalpha_VLM_per_rad']:.2f}/rad vs Helmbold {R['fin_aero']['CLalpha_Helmbold_AR_eff']:.2f} and Barrowman {R['fin_aero']['CLalpha_Barrowman_fin_alone']:.2f}.</p>
 {sec_fig('08_extensions/orbital/delta_v_budget.png','Delta-v budget', '55%')}
+{sec_fig('docs/images/user_screenshots/gmat_hohmann_windows.png','REAL GMAT screenshot (author run on Windows): the included script executed ("Mission run completed")', '85%')}
 
 <h2>10. Validation log</h2>
 {table(val_rows, ['Stage','Check','Reference','Value','Difference','Status'])}
