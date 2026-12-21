@@ -13,23 +13,7 @@
     "packets_sent": 1985,
     "success": true
   },
-  "cad": {
-    "Iyy_loaded_kgm2": 2.821,
-    "cg_dry_m": 1.074,
-    "cg_loaded_m": 1.177,
-    "dry_mass_kg": 6.673,
-    "loaded_mass_kg": 7.915,
-    "structure_mass_kg": 3.523
-  },
-  "cfd": {
-    "mesh": "fine",
-    "model": "euler",
-    "n_su2_cases": 4,
-    "nose_wave_cd_M2": 0.058
-  },
   "fea": {
-    "SF_A_fin_limit_load": 8.6,
-    "SF_B_thrust_bulkhead": 39.2,
     "fin_flutter_at_t_s": 3.5,
     "fin_flutter_min_margin": 1.68,
     "fin_flutter_speed_ms": 569.0
@@ -99,58 +83,6 @@
     "p_exit_bar": 1.422,
     "source": "NASA cea (live run)"
   },
-  "trajectory_openrocket": {
-    "cg_at_low_aoa_m": 1.16,
-    "cg_initial_m": 1.178,
-    "cp_first_valid_m": 1.281,
-    "cp_low_aoa_m": 1.382,
-    "drift_m": 119.653,
-    "flight_time_s": 183.227,
-    "ground_hit_velocity_ms": 6.226,
-    "launch_rod_velocity_ms": 19.881,
-    "liftoff_mass_kg": 7.915,
-    "max_acceleration_ms2": 125.197,
-    "max_altitude_m": 2813.63,
-    "max_dynamic_pressure_Pa": 62554.986,
-    "max_mach": 0.968,
-    "max_velocity_ms": 327.103,
-    "stability_first_valid_cal": 1.086,
-    "stability_low_aoa_cal": 2.217,
-    "t_low_aoa_s": 1.054,
-    "time_to_apogee_s": 22.979
-  },
-  "trajectory_rocketpy_cfd": {
-    "apogee_agl_m": 3006.859,
-    "apogee_time_s": 23.654,
-    "cd_source": "cfd",
-    "impact_speed_ms": -6.53,
-    "lateral_distance_m": 419.66,
-    "max_acceleration_g": 13.701,
-    "max_dynamic_pressure_Pa": 66956.554,
-    "max_mach": 1.001,
-    "max_speed_ms": 338.554,
-    "rail_exit_speed_ms": 19.853,
-    "static_margin_burnout_cal": 3.28,
-    "static_margin_initial_cal": 2.24,
-    "static_margin_rail_exit_cal": 2.299,
-    "total_impulse_Ns": 2894.792
-  },
-  "trajectory_rocketpy_empirical": {
-    "apogee_agl_m": 3005.298,
-    "apogee_time_s": 23.647,
-    "cd_source": "empirical",
-    "impact_speed_ms": -6.53,
-    "lateral_distance_m": 419.5,
-    "max_acceleration_g": 13.72,
-    "max_dynamic_pressure_Pa": 66872.725,
-    "max_mach": 1.001,
-    "max_speed_ms": 338.364,
-    "rail_exit_speed_ms": 19.851,
-    "static_margin_burnout_cal": 3.28,
-    "static_margin_initial_cal": 2.24,
-    "static_margin_rail_exit_cal": 2.299,
-    "total_impulse_Ns": 2894.792
-  },
   "trajectory_sim2d": {
     "apogee_m": 3001.485,
     "cd_source": "empirical",
@@ -163,19 +95,6 @@
     "max_q_Pa": 66825.227,
     "t_apogee_s": 23.6,
     "t_land_s": 190.79
-  },
-  "trajectory_sim2d_cfd": {
-    "apogee_m": 3003.02,
-    "cd_source": "cfd",
-    "drift_m": 670.088,
-    "land_speed_ms": 7.194,
-    "land_vertical_speed_ms": 6.538,
-    "mass_source": "FreeCAD mass properties",
-    "max_accel_g": 14.7,
-    "max_mach": 1.0,
-    "max_q_Pa": 66902.203,
-    "t_apogee_s": 23.61,
-    "t_land_s": 190.86
   },
   "trajectory_sim2d_empirical": {
     "apogee_m": 3001.485,

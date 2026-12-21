@@ -1,0 +1,85 @@
+
+***************************************************************************************************************************************************************************************** 
+
+# Name                   Value      Units             
+Sref_                   0.0168000 Lunit^2             
+Cref_                   0.1200000 Lunit               
+Bref_                   0.1400000 Lunit               
+Xcg_                    0.0000000 Lunit               
+Ycg_                    0.0000000 Lunit               
+Zcg_                    0.0000000 Lunit               
+Mach_                   0.3000000 no_unit             
+AoA_                    0.0000000 deg                 
+Beta_                   0.0000000 deg                 
+Rho_                    0.0023770 Munit/Lunit^3       
+Vinf_                 100.0000000 Lunit/Tunit         
+Roll__Rate              0.0000000 rad/Tunit           
+Pitch_Rate              0.0000000 rad/Tunit           
+Yaw___Rate              0.0000000 rad/Tunit           
+
+
+
+Solver Case: 1 
+
+                                                                    Surface Integration Forces and Moments -->                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Wake Induced Forces -->  
+                                                                    Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Su Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake- 
+      Iter             Mach             AoA              Beta              CLo             CLi            CLtot              CDo              CDi             CDtot              CSo              CSi            CStot               L/D              E               CMox             CMoy             CMoz             CMix             CMiy             CMiz             CMxtot           CMytot           CMztot           CFox             CFoy             CFoz             CFix             CFiy             CFiz             CFxtot           CFytot           CFztot           CLwtot           CDwtot           CSwtot           CLiw             CDiw             CSiw             CFwxtot          CFwytot          CFwztot         CFiwx            CFiwy            CFiwz           LoDw              Ew              T/QS         L2 Residual      Max Residual     Wall_Time 
+               1   0.300000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000 -12.615776065069 -11.931291999573   0.051999999996 
+
+***************************************************************************************************************************************************************************************** 
+
+# Name                   Value      Units             
+Sref_                   0.0168000 Lunit^2             
+Cref_                   0.1200000 Lunit               
+Bref_                   0.1400000 Lunit               
+Xcg_                    0.0000000 Lunit               
+Ycg_                    0.0000000 Lunit               
+Zcg_                    0.0000000 Lunit               
+Mach_                   0.3000000 no_unit             
+AoA_                    4.0000000 deg                 
+Beta_                   0.0000000 deg                 
+Rho_                    0.0023770 Munit/Lunit^3       
+Vinf_                 100.0000000 Lunit/Tunit         
+Roll__Rate              0.0000000 rad/Tunit           
+Pitch_Rate              0.0000000 rad/Tunit           
+Yaw___Rate              0.0000000 rad/Tunit           
+
+
+
+Solver Case: 2 
+
+                                                                    Surface Integration Forces and Moments -->                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Wake Induced Forces -->  
+                                                                    Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Su Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake- 
+      Iter             Mach             AoA              Beta              CLo             CLi            CLtot              CDo              CDi             CDtot              CSo              CSi            CStot               L/D              E               CMox             CMoy             CMoz             CMix             CMiy             CMiz             CMxtot           CMytot           CMztot           CFox             CFoy             CFoz             CFix             CFiy             CFiz             CFxtot           CFytot           CFztot           CLwtot           CDwtot           CSwtot           CLiw             CDiw             CSiw             CFwxtot          CFwytot          CFwztot         CFiwx            CFiwy            CFiwz           LoDw              Ew              T/QS         L2 Residual      Max Residual     Wall_Time 
+               1   0.300000000000   4.000000000000   0.000000000000  -0.000359651699   0.000000000000  -0.000359651699   0.005143258909   0.000000000000   0.005143258909   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000  -0.000359651699   0.005143258909   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.626899645053   0.843584518482   0.023999999990 
+               2   0.300000000000   4.000000000000   0.000000000000  -0.000373912278   0.179296161917   0.178922249639   0.005347194694   0.006951600797   0.012298795491   0.000000000000   0.000000000000   0.000000000000  14.578351355039   1.261713034435   0.000000000000   0.000000000000   0.000000000000  -0.000000000000  -0.121538543559   0.000000000000  -0.000000000000  -0.121538543559   0.000000000000   0.005360251999   0.000000000000   0.000000000000  -0.005572400964   0.000000000000   0.179344324637  -0.000212148966   0.000000000000   0.179344324637   0.179641311569   0.003223590493   0.000000000000   0.180015223847  -0.002123604201   0.000000000000  -0.009315406445   0.000000000000   0.179428580669  -0.014675658444   0.000000000000   0.179428580669  55.843080633739   0.000000000000   0.000000000000  -2.150188308899  -1.491718916142   0.063999999998 
+               3   0.300000000000   4.000000000000   0.000000000000  -0.000373916492   0.179339550735   0.178965634243   0.005347254958   0.006930988127   0.012278243085   0.000000000000   0.000000000000   0.000000000000  14.606287682263   1.266077900165   0.000000000000   0.000000000000   0.000000000000  -0.000000000000  -0.121609692634   0.000000000000  -0.000000000000  -0.121609692634   0.000000000000   0.005360312410   0.000000000000   0.000000000000  -0.005595990074   0.000000000000   0.179386169894  -0.000235677664   0.000000000000   0.179386169894   0.179669724761   0.003218386401   0.000000000000   0.180043641253  -0.002128868557   0.000000000000  -0.009322579865   0.000000000000   0.179456561628  -0.014682892275   0.000000000000   0.179456561628  55.942207934399   0.000000000000   0.000000000000  -2.333481442781  -1.428196269596   0.183999999994 
+
+***************************************************************************************************************************************************************************************** 
+
+# Name                   Value      Units             
+Sref_                   0.0168000 Lunit^2             
+Cref_                   0.1200000 Lunit               
+Bref_                   0.1400000 Lunit               
+Xcg_                    0.0000000 Lunit               
+Ycg_                    0.0000000 Lunit               
+Zcg_                    0.0000000 Lunit               
+Mach_                   0.3000000 no_unit             
+AoA_                    8.0000000 deg                 
+Beta_                   0.0000000 deg                 
+Rho_                    0.0023770 Munit/Lunit^3       
+Vinf_                 100.0000000 Lunit/Tunit         
+Roll__Rate              0.0000000 rad/Tunit           
+Pitch_Rate              0.0000000 rad/Tunit           
+Yaw___Rate              0.0000000 rad/Tunit           
+
+
+
+Solver Case: 3 
+
+                                                                    Surface Integration Forces and Moments -->                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Wake Induced Forces -->  
+                                                                    Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Surf-Su Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake-Wake- 
+      Iter             Mach             AoA              Beta              CLo             CLi            CLtot              CDo              CDi             CDtot              CSo              CSi            CStot               L/D              E               CMox             CMoy             CMoz             CMix             CMiy             CMiz             CMxtot           CMytot           CMztot           CFox             CFoy             CFoz             CFix             CFiy             CFiz             CFxtot           CFytot           CFztot           CLwtot           CDwtot           CSwtot           CLiw             CDiw             CSiw             CFwxtot          CFwytot          CFwztot         CFiwx            CFiwy            CFiwz           LoDw              Ew              T/QS         L2 Residual      Max Residual     Wall_Time 
+               1   0.300000000000   8.000000000000   0.000000000000  -0.000717551210   0.000000000000  -0.000717551210   0.005105642154   0.000000000000   0.005105642154   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000  -0.000717551210   0.005105642154   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.005155818223   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.000000000000   0.926870430571   1.143555304000   0.075000000012 
+               2   0.300000000000   8.000000000000   0.000000000000  -0.000830984756   0.355366548676   0.354535563919   0.005912763774   0.027529092385   0.033441856159   0.000000000000   0.000000000000   0.000000000000  10.626400250800   1.251597317450   0.000000000000   0.000000000000   0.000000000000  -0.000000000000  -0.241215100124   0.000000000000  -0.000000000000  -0.241215100124   0.000000000000   0.005970871889   0.000000000000   0.000000000000  -0.022196283406   0.000000000000   0.355739455006  -0.016225411518   0.000000000000   0.355739455006   0.360255090676  -0.002454595990   0.000000000000   0.361086075432  -0.008367359764   0.000000000000  -0.052568526136   0.000000000000   0.356407499163  -0.058539398025   0.000000000000   0.356407499163   0.000000000000   0.000000000000   0.000000000000  -1.850030748648  -1.191644731149   0.137000000002 
+               3   0.300000000000   8.000000000000   0.000000000000  -0.000830994337   0.355507831091   0.354676836754   0.005912831946   0.027454737229   0.033367569174   0.000000000000   0.000000000000   0.000000000000  10.654292173129   1.255985079312   0.000000000000   0.000000000000   0.000000000000  -0.000000000000  -0.241371771381   0.000000000000  -0.000000000000  -0.241371771381   0.000000000000   0.005970940730   0.000000000000   0.000000000000  -0.022289577655   0.000000000000   0.355869014233  -0.016318636925   0.000000000000   0.355869014233   0.360270704861  -0.002457833162   0.000000000000   0.361101699198  -0.008370665108   0.000000000000  -0.052573904879   0.000000000000   0.356422510864  -0.058544845610   0.000000000000   0.356422510864   0.000000000000   0.000000000000   0.000000000000  -2.146541116338  -1.211893709406   0.200000000012 

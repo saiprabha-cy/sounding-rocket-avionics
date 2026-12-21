@@ -13,7 +13,7 @@
   "baro_rejected": 0,
   "landed_state": true,
   "kf_rms_alt_err_coast_m": 1.2525605713322134,
-  "kf_max_abs_alt_err_m": 8.341595982168304,
+  "kf_max_abs_alt_err_m": 8.341595982168302,
   "packets_sent": 1985,
   "packets_rx": 1866,
   "crc_rejects": 22,

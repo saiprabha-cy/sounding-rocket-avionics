@@ -15,7 +15,7 @@
   "drogue_airspeed_max_ms": 38.70000746494618,
   "drogue_delay_mean_s": 0.4842000000000757,
   "drogue_delay_max_s": 0.5700000000000891,
-  "kf_rms_mean_m": 1.998568548979317,
+  "kf_rms_mean_m": 1.99856854897932,
   "max_mach_max": 1.1071187172454025,
   "max_g_max": 16.06673100437092,
   "n_faults_injected": 22,
