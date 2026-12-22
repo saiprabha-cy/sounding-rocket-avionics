@@ -55,16 +55,24 @@ All disciplines read the same parameter set (`common/params.py`); each stage wri
 
 ```mermaid
 flowchart LR
-    P[common/params.py<br/>single source of truth] --> A[01 Propulsion<br/>NASA CEA, BATES grain]
-    A -->|thrust curve, .eng| T
-    P --> C[02 CAD<br/>FreeCAD]
-    C -->|mass, CG, inertia| T[03 Trajectory<br/>fast 2-D, RocketPy, OpenRocket]
-    F[04 CFD<br/>Gmsh, SU2, ParaView] -->|Cd(M)| T
-    T -->|q_max, thrust| S[05 Structures<br/>FreeCAD FEM, CalculiX]
-    T -->|truth flight| V[06 Avionics in the loop<br/>sensors, Kalman, state machine, telemetry]
-    V -->|parachute commands| T
-    V --> M[07 Monte Carlo<br/>dispersions + sensor faults]
-    T --> X[08 Extensions<br/>orbital, fin aerodynamics]
+    P["common/params.py<br/>single source of truth"] --> A["01 Propulsion<br/>NASA CEA, BATES grain"]
+    P --> C["02 CAD<br/>FreeCAD"]
+
+    T["03 Trajectory<br/>fast 2-D, RocketPy, OpenRocket"]
+    F["04 CFD<br/>Gmsh, SU2, ParaView"]
+    S["05 Structures<br/>FreeCAD FEM, CalculiX"]
+    V["06 Avionics in the loop<br/>sensors, Kalman, state machine, telemetry"]
+    M["07 Monte Carlo<br/>dispersions + sensor faults"]
+    X["08 Extensions<br/>orbital, fin aerodynamics"]
+
+    A -->|"thrust curve, .eng"| T
+    C -->|"mass, CG, inertia"| T
+    F -->|"Cd(M)"| T
+    T -->|"q_max, thrust"| S
+    T -->|"truth flight"| V
+    V -->|"parachute commands"| T
+    V --> M
+    T --> X
 ```
 
 ---
